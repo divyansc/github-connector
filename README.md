@@ -98,3 +98,8 @@ Uses GitHub Personal Access Token stored securely in `.env` file.
 
 * `.env` file is ignored using `.gitignore`
 * Swagger UI is available at `/docs` for testing APIs
+
+---
+
+## 📹 Project Demo Video
+https://drive.google.com/file/d/1ZbkxLRgVTfG7N53-1vFbDi54rnorbwko/view?usp=sharing
